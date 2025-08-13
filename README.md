@@ -2,6 +2,10 @@
 
 clickup thru claude
 
+<a href="https://glama.ai/mcp/servers/@noah-vh/mcp-server-clickup">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@noah-vh/mcp-server-clickup/badge" alt="ClickUp Operator MCP server" />
+</a>
+
 ```bash
 uv --directory C:\Users\noahv\Documents\GitHub\clickup-operator run clickup-operator
 ```
